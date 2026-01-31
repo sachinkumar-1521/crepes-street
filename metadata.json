@@ -1,0 +1,7 @@
+{
+  "name": "SANSKAAR AI",
+  "description": "An AI-powered parenting and life-learning ecosystem blending global best practices with modernized Indian ancient wisdom for raising future-ready humans.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
